@@ -5,7 +5,7 @@
 
 Summary:	Digital vaccination, test and recovery certificate parsing
 Name:		khealthcertificate
-Version:	26.08.1
+Version:	26.12.0
 Release:	1
 License:	LGPLv2+
 Group:		System/Libraries
